@@ -1,0 +1,28 @@
+{% extends "calculator/base.html" %}
+
+{% block title %}{{app_name}}{% endblock %}
+
+{% block content %}
+<main class="calculator">
+    <h1>{{app_name}}</h1>
+    <p class="date">{{today|date:"l,j F Y"}}</p>
+
+    <div class="screen">
+    <div id="expression" class="expression"></div>
+    <div id="display" class="display">0</div>
+    </div>
+
+    <div class="keypad">
+        <button type="button" class="key key-clear" data-action="clear">C</button>
+        <button type="button" class="key key-light" data-action="backspace">DEL</button>
+        <button type="button" class="key key-light" data-action="percent">%</button>
+        <button type="button" class="key key-op" data-operator="/">&divide;</button>
+
+        <button type="button" class="key" data-number="7">7</button>
+        <button type="button" class="key" data-number="8">8</button>
+        <button type="button" class="key" data-number="9">9</button>
+        <button type="button" class="key key-op" data-operator="*">&times;</button>
+    </div>
+</main>
+
+{% endblock %}
