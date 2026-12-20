@@ -1,0 +1,107 @@
+/* ---------- Basic reset and colours ---------- */
+:root {
+    --green: #007a5e;
+    --green-dark: #005a45;
+    --red: #ce1126;
+    --yellow: #fcd116;
+    --grey: #6b7280;
+    --light: #f3f4f6;
+}
+
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 20;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--light);
+    color: #1f2937;
+}
+
+/* ---------- The white calculator body ---------- */
+.calculator {
+    max-width: 340px;
+    margin: 20px auto;
+    padding: 20px;
+    background: wheat;
+    border-top: 6px solid var(--green);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    margin: 0;
+    font-size: 22px;
+    color: var(--green);
+}
+
+.date {
+    margin: 4px 0 16px;
+    color: var(--grey);
+    font-size: 13px;
+}
+
+/* ---------- The screen ---------- */
+.screen {
+    margin-bottom: 14px;
+    padding: 12px 14px;
+    background: #111827;
+    color: white;
+    border-radius: 8px;
+    text-align: right;
+}
+
+.expression {
+    min-height: 20px;
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+.display {
+    font-size: 36px;
+    font-weight: bold;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+/*---------- The keypad ----------*/
+.keypad {
+    display: 16px 0;
+    font-size: 20px;
+    color: #111827;
+    background: #e5e7eb;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.key:hover {
+    filter: brightness(0.92);
+}
+
+.key:active {
+    transform: scale(0.96);
+}
+
+/*---------- Colours of special keys ---------- */
+.key-light {
+    font-size: 16px;
+    background: #d1d5db;
+}
+
+.key-op {
+    background: var(--yellow);
+}
+
+.key-clear {
+    color: white;
+    background: var(--green);
+}
+
+.hint {
+    margin: 14px 0 0;
+    color: var(--grey);
+    font-size: 12px;
+    text-align: center;
+}

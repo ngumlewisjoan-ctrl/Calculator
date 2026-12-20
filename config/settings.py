@@ -88,7 +88,7 @@ AUTH_PASSWORD_VALIDATORS = [
 
 LANGUAGE_CODE = 'en-us'
 
-TIME_ZONE = 'Africa/Bamenda'
+TIME_ZONE = 'Africa/Cameroon'
 
 USE_I18N = True
 
